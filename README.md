@@ -8,6 +8,7 @@ Evaluating whether small LLMs (Qwen3 0.6B, 1.7B, 4B) understand intuitive physic
 - `Qwen3_0_6B_llm_cognitive_evaluation.ipynb` — Experiment notebook for Qwen3-0.6B for prompting, surprisal, and probing
 - `Qwen3_1_7B_llm_cognitive_evaluation.ipynb` — Experiment notebook for Qwen3-1.7B for prompting, surprisal, and probing
 - `Qwen3_4B_llm_cognitive_evaluation.ipynb` — Experiment notebook for Qwen3-4B for promting, surprisal, and probing
+- `LLMProjectEvan.pdf` — Final project report
 - `Results/` — All output figures
   - `Method1_Results/` — Prompting accuracy across three model sizes
   - `Method2_Results/` — Surprisal comparison plots across three model sizes
