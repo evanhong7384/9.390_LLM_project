@@ -14,3 +14,4 @@ Evaluating whether small LLMs (Qwen3 0.6B, 1.7B, 4B) understand intuitive physic
   - `Method2_Results/` — Surprisal comparison plots across three model sizes
   - `Method3_Results/` — Probing accuracy across layers per model
   - `Qwen3_*_all3.png` — Cross-method comparison summaries per model across the three test methods(prompting, probing, and surprisal)
+  - 
